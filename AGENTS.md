@@ -28,7 +28,7 @@ Ingen `package.json`, ingen build, ingen `verify`-script.
 - Tokens i `jernbane-2026.css :root`: `--forest`, `--linen`, `--copper`, `--brass`, `--ink`, `--display` (Anton), `--body` (Schibsted Grotesk), `--ease`. Afvig aldrig.
 - Dagens ret styres af CMS (`data-cms="dagens-ret"`, felterne `dato`/`ret`/`pris`): ret ikke attributterne. Kontaktformularen er preview-only (kundenote 2026-08-24).
 - Billeder i `billeder/` (logo lys/creme, `2026/`), rollback/checkpoint-noter i `docs\deploy\`, sæsonskabeloner (SVG 1080x1080) i `social\`.
-- `.claude/settings.local.json` er TRACKED og dirty (indeholder `git commit`/`git push`-tilladelser, ikke fra denne opgave): rør ikke, commit ikke. Untracked: `billeder/nudler.jpg`, `billeder/rapheephon.jpg`.
+- `.claude/settings.local.json` er TRACKED og dirty (git-tilladelser + vault-læseadgang, 10/10): commit ikke; afgør med Lucas om den skal untrackes. Untracked: `billeder/nudler.jpg`, `billeder/rapheephon.jpg`.
 
 ## Regler
 1. Aldrig `master` uden Lucas: ny gren + Vercel-preview, Lucas merger. Samler ændringer; maks 2-3 prod-deploys/dag; `[skip vercel]` ved docs.
